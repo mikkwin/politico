@@ -1,5 +1,0 @@
-name: Politico
-version: '1.0.0'
-main: me.user.politico.Politico
-api-version: '26.2'
-description: My Kotlin Paper plugin
