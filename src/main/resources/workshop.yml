@@ -1,0 +1,28 @@
+# Operation types: INTERACT | WAIT
+# tool key is only usable under INTERACT operation type.
+#
+# WAIT operation needs the time key. It records in seconds
+# INTERACT operation needs the actions_required keyword. It records in interactions. (right click or left click)
+
+workshop-block: LECTERN
+
+workshops:
+
+  smelter:
+    display_name: "Smelter"
+    structure: "smelter"
+    input_type: REPLACE
+    recipes:
+      iron_sword_mould:
+        operation: WAIT
+        time: 60
+
+  anvil:
+    display_name: "Anvil"
+    structure: "anvil"
+    input_type: REPLACE
+    recipes:
+      iron_sword:
+        operation: INTERACT
+        actions_required: 60
+        tool: hammer

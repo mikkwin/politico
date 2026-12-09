@@ -1,0 +1,65 @@
+#     General Config
+# This section sets the general/misc settings of the sub system.
+
+characters:
+  maxAge: 35
+  minAge: 25
+
+#     CHARACTER GUI
+# This section is for customizing the GUI without having to edit the plugin.
+
+characterGui:
+  title: ""
+  size: 27
+  guiItems:
+    next:
+      title: "Next"
+      lore: []
+      material: "BLACK_STAINED_GLASS_PANE"
+      slot: 26
+    prev:
+      title: "Previous"
+      lore: []
+      material: "BLACK_STAINED_GLASS_PANE"
+      slot: 18
+    acceptItem:
+      title: "Continue"
+      lore: []
+      material: "GREEN_STAINED_GLASS_PANE"
+      slot: 2
+
+    acceptItemDeny:
+      title: "<strikethrough>Continue</strikethrough>"
+      lore: []
+      material: "RED_STAINED_GLASS_PANE"
+      slot: 2
+
+    cancelItem:
+      title: "Cancel"
+      lore: []
+      material: "RED_STAINED_GLASS_PANE"
+      slot: 3
+
+    firstnameItem:
+      title: "Click to add first name."
+      lore: []
+      material: "YELLOW_STAINED_GLASS_PANE"
+      slot: 4
+
+    surnameItem:
+      title: "Click to add surname"
+      lore: []
+      material: "YELLOW_STAINED_GLASS_PANE"
+      slot: 5
+
+    backstoryItem:
+      unselected: 'BOOK'
+      selected: 'WRITTEN_BOOK'
+
+    backstories:
+      - name: 'Farmer'
+        lore: []
+      - name: 'Smith'
+        lore: []
+      - name: 'Woodcutter'
+        lore: []

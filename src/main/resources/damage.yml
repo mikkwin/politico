@@ -1,0 +1,57 @@
+damageModifiers:
+  - type: "BLUNT"
+    modifiers:
+      - armor: "NONE"
+        modifier: 1.5
+      - armor: "LIGHT"
+        modifier: 0.9
+      - armor: "MEDIUM"
+        modifier: 0.7
+      - armor: "HARD"
+        modifier: 0.5
+  - type: "PIERCE"
+    modifiers:
+      - armor: "NONE"
+        modifier: 1.7
+      - armor: "LIGHT"
+        modifier: 0.9
+      - armor: "MEDIUM"
+        modifier: 0.2
+      - armor: "HARD"
+        modifier: 0.01
+  - type: "SLASH"
+    modifiers:
+      - armor: "NONE"
+        modifier: 2.0
+      - armor: "LIGHT"
+        modifier: 0.9
+      - armor: "MEDIUM"
+        modifier: 0.3
+      - armor: "HARD"
+        modifier: 0.1
+
+damageTypes:
+  - type: "sword"
+    damage: 30.0
+    modifier: "SLASH"
+  - type: "axe"
+    damage: 20.0
+    modifier: "SLASH"
+  - type: "mace"
+    damage: 20
+    modifier: "BLUNT"
+  - type: "spear"
+    damage: 50
+    modifier: "PIERCE"
+  - type: "hoe"
+    damage: 20
+    modifier: "PIERCE"
+  - type: "pickaxe"
+    damage: 20
+    modifier: "PIERCE"
+  - type: "shovel"
+    damage: 20
+    modifier: "BLUNT"
+  - type: "bow"
+    damage: 10
+    modifier: "PIERCE"

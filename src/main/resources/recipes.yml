@@ -1,0 +1,39 @@
+# All recipes must be structured as such:
+#  <identifier>:
+#    name: "NAME" #Name
+#    catalysts: #Optional
+#      - type: ITEM_STRING # Such as DIAMOND, IRON_SWORD, etc.
+#        amount: 1
+#
+#    input:
+#      - type: ITEM_STRING
+#        amount: 1
+#
+#    output:
+#      - type: ITEM_STRING
+#        amount: 1
+
+recipes:
+
+  iron_sword_mould:
+    name: "Iron sword mould"
+    qualitative: false
+    catalysts:
+      - type: SWORD_MOULD
+        amount: 1
+    input:
+      - type: IRON_INGOT
+        amount: 3
+    output:
+      - type: UNFINISHED_SWORD
+        amount: 1
+
+  iron_sword:
+    name: "Iron Sword"
+    qualitative: true
+    input:
+      - type: UNFINISHED_SWORD
+        amount: 1
+    output:
+      - type: IRON_SWORD
+        amount: 1

@@ -1,0 +1,22 @@
+FROM eclipse-temurin:21-jre
+
+WORKDIR /server
+
+RUN apt-get update && apt-get install -y curl ca-certificates python3 && rm -rf /var/lib/apt/lists/*
+
+ARG PAPER_VERSION=1.21.4
+
+RUN set -eux; \
+    PAPER_BUILD_NUM=$(curl -fsSL "https://api.papermc.io/v2/projects/paper/versions/${PAPER_VERSION}" | python3 -c "import json,sys; data=json.load(sys.stdin); print(data['builds'][-1])"); \
+    curl -fsSL "https://api.papermc.io/v2/projects/paper/versions/${PAPER_VERSION}/builds/${PAPER_BUILD_NUM}/downloads/paper-${PAPER_VERSION}-${PAPER_BUILD_NUM}.jar" -o /server/paper.jar
+
+RUN mkdir -p /plugins /data
+
+COPY build/libs/politico-1.0.0.jar /plugins/politico.jar
+
+COPY docker/server.properties /data/server.properties
+COPY docker/eula.txt /data/eula.txt
+
+EXPOSE 25565/tcp
+
+CMD ["java", "-jar", "/server/paper.jar", "--nogui", "--universe", "/data", "--world-container", "/data"]

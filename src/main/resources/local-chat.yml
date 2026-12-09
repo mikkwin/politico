@@ -1,0 +1,40 @@
+# Local character chat. Sound travels only through connected, explicitly traversable block positions.
+local-chat:
+  enabled: true
+
+  propagation:
+    # Maximum number of six-directional block steps sound may travel. The maximum range is faintly audible.
+    max-path-distance: 38
+    max-yell-path-distance: 100
+
+    # Diagonal movement is intentionally unsupported in the initial implementation.
+    neighbours:
+      - NORTH
+      - SOUTH
+      - EAST
+      - WEST
+      - UP
+      - DOWN
+
+    block-rules:
+      # Every allowed material has identical acoustic cost. Unknown materials are blocked unless explicitly allowed.
+      default: BLOCKED
+
+      allow:
+        - AIR
+        - CAVE_AIR
+        - VOID_AIR
+        - SHORT_GRASS
+        - TALL_GRASS
+
+      # Explicit block rules take precedence over the default.
+      # If a material appears in both lists, BLOCK takes precedence.
+      block:
+        - STONE
+        - DEEPSLATE
+        - DIRT
+        - OAK_PLANKS
+        - GLASS
+
+  message-format:
+    prefix: ""

@@ -1,0 +1,2 @@
+# Can use the {character} placeholder to get the character name.
+login-message: "<gray>A character has awoken. Good morning <yellow>{character}</yellow>"

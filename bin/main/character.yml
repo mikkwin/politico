@@ -1,0 +1,14 @@
+characters:
+  maxAge: 35
+  minAge: 25
+  backstoryWarning:
+    lore:
+      - '<gold>[!]</gold> Backstories are for roleplay purposes only'
+      - 'and do not affect gameplay mechanics.'
+  backstories:
+    - name: 'farmer'
+      lore: []
+    - name: 'smith'
+      lore: []
+    - name: 'woodcutter'
+      lore: []
